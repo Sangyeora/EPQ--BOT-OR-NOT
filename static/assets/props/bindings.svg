@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="608" height="404" viewBox="0 0 304 202">
+  <defs>
+    <linearGradient id="fore-edge">
+      <stop stop-color="#302419"/>
+      <stop offset=".10" stop-color="#9d7a4b"/>
+      <stop offset=".25" stop-color="#b59d70"/>
+      <stop offset=".93" stop-color="#a98353"/>
+      <stop offset="1" stop-color="#55432e"/>
+    </linearGradient>
+    <linearGradient id="light" x1="0" y1="0" x2=".8" y2="1">
+      <stop stop-color="#efd7a0" stop-opacity=".15"/>
+      <stop offset=".5" stop-color="#b49359" stop-opacity=".03"/>
+      <stop offset="1" stop-color="#211309" stop-opacity=".39"/>
+    </linearGradient>
+    <linearGradient id="spine">
+      <stop stop-color="#0b0803" stop-opacity=".72"/>
+      <stop offset=".22" stop-color="#f1dba4" stop-opacity=".21"/>
+      <stop offset=".48" stop-color="#170b03" stop-opacity=".18"/>
+      <stop offset=".68" stop-color="#170b03" stop-opacity=".52"/>
+      <stop offset=".75" stop-color="#160d04" stop-opacity=".76"/>
+      <stop offset=".84" stop-color="#f0c38b" stop-opacity=".25"/>
+      <stop offset="1" stop-color="#120904" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="grain" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency=".58 .86" numOctaves="3" seed="32"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncR type="linear" slope="2" intercept="-.5"/>
+        <feFuncG type="linear" slope="2" intercept="-.5"/>
+        <feFuncB type="linear" slope="2" intercept="-.5"/>
+      </feComponentTransfer>
+      <feComposite in2="SourceGraphic" operator="in"/>
+    </filter>
+    <pattern id="cloth" width="2" height="2" patternUnits="userSpaceOnUse">
+      <rect width="1" height="2" fill="#110a03" opacity=".18"/>
+      <rect width="2" height=".6" fill="#f6e1ac" opacity=".13"/>
+    </pattern>
+    <g id="ledger">
+      <path d="M8 16H140V191L137 194H13Q4 193 4 186V17Z" fill="#231b11" stroke="#110d07" stroke-width="2"/>
+      <path d="M20 173H137V190H16Q9 188 11 180Z" fill="url(#fore-edge)"/>
+      <path d="M17 183L136 182M18 185H136M15 187L137 186M33 188H120M59 189H129" fill="none" stroke="#59452b" stroke-width=".75" opacity=".6"/>
+      <path d="M19 182L123 181M39 184H136M15 188H92" fill="none" stroke="#f5d495" stroke-width=".65" opacity=".64"/>
+      <path d="M5 18Q5 11 13 11H137L139 13V178L137 180H14Q8 180 5 185Z" fill="currentColor" stroke="#2c1e0f" stroke-width="1.4"/>
+      <path d="M10 12H138V179H10Z" fill="url(#cloth)"/>
+      <path d="M7 16Q7 11 14 11H137V179H9Z" fill="url(#light)"/>
+      <path d="M5 18Q5 10 14 11H24V180H14Q8 180 6 185Z" fill="url(#spine)"/>
+      <path d="M5 18Q6 11 13 11H136L139 13V163M138 168V178H115M20 178H60" stroke="#d2ab74" stroke-width=".9" fill="none" opacity=".43"/>
+      <path d="M13 11H51M100 11H126M6 24V41M139 32V95M138 167V178H125M73 178H90" stroke="#dbb47b" stroke-width="1.4" stroke-dasharray="4 3 2 .6 1" fill="none" opacity=".5"/>
+    </g>
+    <g id="patina">
+      <rect x="6" y="12" width="132" height="167" filter="url(#grain)" opacity=".32" style="mix-blend-mode:soft-light"/>
+      <path d="M8 128L13 89M32 41L81 14M30 151L49 120M135 163L133 177M134 171L119 176M14 173L29 176M133 77L121 142M22 53L24 83" fill="none" stroke="#dac18f" opacity=".26" stroke-width=".5"/>
+    </g>
+  </defs>
+  <!-- Olive linen ledger, index label sewn to the cover. -->
+  <use xlink:href="#ledger" color="#454731"/>
+  <path d="M30 21H128V169H30Z M33 24H125V166H33Z" stroke="#b7a067" stroke-width=".8" opacity=".52" fill="none"/>
+  <g transform="rotate(1.7 79 58)">
+    <path d="M40 35H117L118 77H45L40 74Z" fill="#0d0905" opacity=".52"/>
+    <path d="M40 34H117L118 74L62 75H46L40 72Z" fill="#beaa7f"/>
+    <path d="M43 37H114V71H43Z M48 54H109M48 64H109" fill="none" stroke="#64422a" stroke-width=".8"/>
+    <path d="M56 50L61 42L61 51L67 43L65 51L69 48L72 50L77 44L74 50L84 45L85 50L98 47M49 63Q52 56 53 61L59 60L66 58L62 62L87 60M100 57V62M104 57V62" stroke="#402e21" stroke-width="1.2" fill="none"/>
+    <path d="M40 72L46 75L45 69Z" fill="#e0cea7"/>
+  </g>
+  <g transform="translate(79 120)" stroke="#af9460" fill="none">
+    <circle r="8" stroke-width="1.6"/>
+    <circle r="14" stroke-width="8" stroke-dasharray="1 3"/>
+  </g>
+  <use xlink:href="#patina"/>
+  <!-- Buckram notebook, a loose folded page and a frayed ribbon. -->
+  <g transform="translate(152)">
+    <use xlink:href="#ledger" color="#60382b"/>
+    <path d="M66 14L65 4L125 1L126 12Z" fill="#cdb68a" stroke="#765b39" stroke-width=".6"/>
+    <path d="M76 13L77 6L119 5L123 11Z" fill="#dfc9a0"/>
+    <path d="M127 76L145 74L147 132L128 132Z" fill="#ad9065" stroke="#392a17"/>
+    <path d="M127 75L144 74L144 123L122 121Z" fill="#c7b188"/>
+    <path d="M118 69H139V145H119Z" fill="#472419"/>
+    <path d="M29 21H128V168H29Z M32 25H125V164H32Z" stroke="#af8b56" stroke-width="1" opacity=".72" fill="none"/>
+    <g transform="translate(78 87)" stroke="#c0a16a" fill="none" opacity=".9">
+      <path d="M0 -36L24 0L0 36L-24 0Z"/>
+      <path d="M0 -43V-28M0 43V28M-29 0H-19M29 0H19"/>
+      <path d="M7 -12A14 14 0 1 0 11 9A14 14 0 0 1 7 -12Z" fill="#af9159"/>
+      <path d="M9 -5L11 0L15 1L11 2L9 6L8 2L4 1L8 0Z" fill="#b79964" stroke="none"/>
+    </g>
+    <path d="M54 145H103 M59 148H98" stroke="#b09564" stroke-width=".8"/>
+    <path d="M105 184L116 184L119 202L112 199L107 202Z" fill="#68291d" stroke="#3e1b10"/>
+    <path d="M106 185L108 201M115 185L118 201" stroke="#b96d40" stroke-width=".65"/>
+    <use xlink:href="#patina"/>
+  </g>
+</svg>

@@ -1,0 +1,116 @@
+[
+  {
+    "id": "memory-h",
+    "pair": "memory",
+    "label": "Human",
+    "text": "It is with a kind of fear that I begin to write the history of my life. I have, as it were, a superstitious hesitation in lifting the veil that clings about my childhood like a golden mist. The task of writing an autobiography is a difficult one. When I try to classify my earliest impressions, I find that fact and fancy look alike across the years that link the past with the present. The woman paints the child’s experiences in her own fantasy.",
+    "citation": {
+      "title": "Helen Keller · The Story of My Life · I",
+      "url": "https://github.com/standardebooks/helen-keller_the-story-of-my-life/blob/5447d8de80a503d7e0c5378f8690fabc547754dc/src/epub/text/chapter-1-1.xhtml"
+    },
+    "provenance": "Standard Ebooks, continuous excerpt. For practice only."
+  },
+  {
+    "id": "memory-a",
+    "pair": "memory",
+    "label": "AI",
+    "text": "I set down quite confidently that the door was green. There I stopped. I could see the green door, even the blister in the paint about the keyhole, yet I could not put myself on either side of it. I have been looking at a photograph of that house for so many years that I begin to suspect I remember the photograph. It troubles me to think how much else I may have put in the place of my childhood.",
+    "citation": null,
+    "generation": "OpenAI Codex, English first-person reflection for practice. Topic: doubting a childhood memory. The paired excerpt was visible during composition. Sampling parameters unavailable."
+  },
+  {
+    "id": "visitors-h",
+    "pair": "visitors",
+    "label": "Human",
+    "text": "I have often been asked, “Do not people bore you?” I do not understand quite what that means. I suppose the calls of the stupid and curious, especially of newspaper reporters, are always inopportune. I also dislike people who try to talk down to my understanding. They are like people who when walking with you try to shorten their steps to suit yours; the hypocrisy in both cases is equally exasperating.",
+    "citation": {
+      "title": "Helen Keller · The Story of My Life · XXIII",
+      "url": "https://github.com/standardebooks/helen-keller_the-story-of-my-life/blob/5447d8de80a503d7e0c5378f8690fabc547754dc/src/epub/text/chapter-1-23.xhtml"
+    },
+    "provenance": "Standard Ebooks, continuous excerpt. For practice only."
+  },
+  {
+    "id": "visitors-a",
+    "pair": "visitors",
+    "label": "AI",
+    "text": "I wish my visitors would sometimes be so rude as to disagree with me. Yesterday I contradicted a gentleman expressly to see what he would do, and he agreed with me again. I could have laughed had I been less vexed. What a very poor opinion he must have formed of my temper, to be at such pains to spare it!",
+    "citation": null,
+    "generation": "OpenAI Codex, English first-person reflection for practice. Topic: resenting misplaced politeness. The paired excerpt was visible during composition. Sampling parameters unavailable."
+  },
+  {
+    "id": "reading-h",
+    "pair": "reading",
+    "label": "Human",
+    "text": "In a word, literature is my Utopia. Here I am not disfranchised. No barrier of the senses shuts me out from the sweet, gracious discourse of my book-friends. They talk to me without embarrassment or awkwardness. The things I have learned and the things I have been taught seem of ridiculously little importance compared with their “large loves and heavenly charities.”",
+    "citation": {
+      "title": "Helen Keller · The Story of My Life · XXI",
+      "url": "https://github.com/standardebooks/helen-keller_the-story-of-my-life/blob/5447d8de80a503d7e0c5378f8690fabc547754dc/src/epub/text/chapter-1-21.xhtml"
+    },
+    "provenance": "Standard Ebooks, continuous excerpt. For practice only."
+  },
+  {
+    "id": "reading-a",
+    "pair": "reading",
+    "label": "AI",
+    "text": "With a book I am seldom shy. I may go back to the beginning of a sentence half a dozen times without anybody having the least suspicion that I am slow. How often at dinner I have let some delightful thing go by me for want of courage to ask to have it said again.",
+    "citation": null,
+    "generation": "OpenAI Codex, English first-person reflection for practice. Topic: feeling at ease in the company of books. The paired excerpt was visible during composition. Sampling parameters unavailable."
+  },
+  {
+    "id": "pride-h",
+    "pair": "pride",
+    "label": "Human",
+    "text": "In reality, there is, perhaps, no one of our natural passions so hard to subdue as pride. Disguise it, struggle with it, beat it down, stifle it, mortify it as much as one pleases, it is still alive, and will every now and then peep out and show itself; you will see it, perhaps, often in this history; for, even if I could conceive that I had completely overcome it, I should probably be proud of my humility.",
+    "citation": {
+      "title": "Benjamin Franklin · The Autobiography of Benjamin Franklin · IX",
+      "url": "https://github.com/standardebooks/benjamin-franklin_the-autobiography-of-benjamin-franklin/blob/3c45b63bf58a3aeba58f9ab23add1f25f96b7238/src/epub/text/chapter-9.xhtml"
+    },
+    "provenance": "Standard Ebooks, continuous excerpt. For practice only."
+  },
+  {
+    "id": "pride-a",
+    "pair": "pride",
+    "label": "AI",
+    "text": "It pleased me once to keep a little account of the occasions on which I had resisted the temptation to speak of myself. The account grew so creditably that I was impatient to show it to a friend. I had actually got my hand into my pocket for the book before it occurred to me by what an odd contrivance I had managed to indulge my vanity at so little expense.",
+    "citation": null,
+    "generation": "OpenAI Codex, English first-person reflection for practice. Topic: the persistence of pride. The paired excerpt was visible during composition. Sampling parameters unavailable."
+  },
+  {
+    "id": "quiet-h",
+    "pair": "quiet",
+    "label": "Human",
+    "text": "Now that the cars are gone by and all the restless world with them, and the fishes in the pond no longer feel their rumbling, I am more alone than ever. For the rest of the long afternoon, perhaps, my meditations are interrupted only by the faint rattle of a carriage or team along the distant highway.",
+    "citation": {
+      "title": "Henry David Thoreau · Walden · Sounds",
+      "url": "https://github.com/standardebooks/henry-david-thoreau_walden/blob/73623f64b08fbb42c5c5fee2a057f3e5e8b69dfa/src/epub/text/sounds.xhtml"
+    },
+    "provenance": "Standard Ebooks, continuous excerpt. For practice only."
+  },
+  {
+    "id": "quiet-a",
+    "pair": "quiet",
+    "label": "AI",
+    "text": "While the wheels were audible I had no curiosity about the travellers. Now I find myself following them in thought down the long hill and over the bridge. I had supposed I wanted quiet, and here I am listening for the last poor little sound of them with as much attention as if I expected news.",
+    "citation": null,
+    "generation": "OpenAI Codex, English first-person reflection for practice. Topic: feeling alone after the sound of passing traffic. The paired excerpt was visible during composition. Sampling parameters unavailable."
+  },
+  {
+    "id": "evening-h",
+    "pair": "evening",
+    "label": "Human",
+    "text": "This is a delicious evening, when the whole body is one sense, and imbibes delight through every pore. I go and come with a strange liberty in Nature, a part of herself. As I walk along the stony shore of the pond in my shirtsleeves, though it is cool as well as cloudy and windy, and I see nothing special to attract me, all the elements are unusually congenial to me. The bullfrogs trump to usher in the night, and the note of the whip-poor-will is borne on the rippling wind from over the water.",
+    "citation": {
+      "title": "Henry David Thoreau · Walden · Solitude",
+      "url": "https://github.com/standardebooks/henry-david-thoreau_walden/blob/73623f64b08fbb42c5c5fee2a057f3e5e8b69dfa/src/epub/text/solitude.xhtml"
+    },
+    "provenance": "Standard Ebooks, continuous excerpt. For practice only."
+  },
+  {
+    "id": "evening-a",
+    "pair": "evening",
+    "label": "AI",
+    "text": "This evening I went down to the water in a very bad humour. I had a long speech ready for a man who was by this time several miles away. A little way out on the pond a leaf went round and round, apparently against the wind. I stood watching it for some time. When I took up my argument again I had forgotten the best part of it, and, to my surprise, was quite content to let it go.",
+    "citation": null,
+    "generation": "OpenAI Codex, English first-person reflection for practice. Topic: serenity beside a pond at nightfall. The paired excerpt was visible during composition. Sampling parameters unavailable."
+  }
+]

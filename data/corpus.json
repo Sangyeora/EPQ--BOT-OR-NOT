@@ -1,0 +1,138 @@
+[
+  {
+    "id": "feedback-h",
+    "pair": "feedback",
+    "label": "Human",
+    "text": "Start by reading the piece in its entirety before editing or making comments. Though you may be tempted to give line edits on an early draft, resist this temptation! It’s likely that much of the text will change from draft to draft, so your line-editing work may be lost by the final draft. Focus on the central goal or message of the piece—not specific wording or stylistic decisions. If you find yourself needing to comment on structural issues or key messages, it’s probably worth setting up a meeting to talk through things.",
+    "citation": {
+      "title": "18F Content Guide · Gather feedback",
+      "url": "https://github.com/18F/content-guide/blob/1b1723d3d5b8f91d92c16487c88b56265dc0ec3a/_pages/our-approach/gather-feedback.md"
+    }
+  },
+  {
+    "id": "feedback-a",
+    "pair": "feedback",
+    "label": "AI",
+    "text": "Read the whole draft before you decide what needs changing. A sentence that seems unnecessary on page one may explain a choice much later. On your first pass, put a small mark beside each place where you stop following the argument. When you talk to the writer, start with one of those places. Explain what you expected to find there and ask what they wanted the passage to do. Leave the spelling and punctuation for a later pass.",
+    "citation": null
+  },
+  {
+    "id": "plain-language-h",
+    "pair": "plain-language",
+    "label": "Human",
+    "text": "In most cases, you can avoid these figures of speech by describing what you’re actually doing. Be open and specific.\n\nIf you're struggling to use plain language, try writing conversationally. Picture your audience and write as if you were talking to them one-on-one, with the authority of someone who can actively help.\n\nDon’t use formal or long words when easy or short ones will do. Use buy instead of purchase, help instead of assist, about instead of approximately, and so on.",
+    "citation": {
+      "title": "18F Content Guide · Plain language",
+      "url": "https://github.com/18F/content-guide/blob/1b1723d3d5b8f91d92c16487c88b56265dc0ec3a/_pages/our-approach/plain-language.md"
+    }
+  },
+  {
+    "id": "plain-language-a",
+    "pair": "plain-language",
+    "label": "AI",
+    "text": "A good plain-language edit starts with the question a reader brought to the page. If the answer is buried in the fourth paragraph, pull it forward. Give each instruction a clear verb and name the person who should act. Read the result aloud. A phrase such as “submit the required documentation” sounds normal in an office but leaves someone at home wondering which documents to send. Name them wherever you can.",
+    "citation": null
+  },
+  {
+    "id": "tone-h",
+    "pair": "tone",
+    "label": "Human",
+    "text": "Our voice is our unique personality. It can be helpful to think of voice as analogous to a person’s voice. Just as you can identify your best friend in a crowd as soon as you hear her distinctive laugh, you can use an author’s or organization’s voice to identify a piece of writing even if you haven’t seen the byline. A well-crafted voice communicates personality and values — it’s a distilled representation of an author or organization.",
+    "citation": {
+      "title": "18F Content Guide · Voice and tone",
+      "url": "https://github.com/18F/content-guide/blob/1b1723d3d5b8f91d92c16487c88b56265dc0ec3a/_pages/our-style/voice-and-tone.md"
+    }
+  },
+  {
+    "id": "tone-a",
+    "pair": "tone",
+    "label": "AI",
+    "text": "A reader can often place an unfamiliar notice by the way it talks. An organization that normally uses short, direct sentences sounds different from one that prefers long explanations and cautious qualifications. The approach should feel familiar across a payment form, an email and a help page. The attitude can shift. A missed payment calls for calm instructions and a clear way forward. A successful application leaves room for some warmth.",
+    "citation": null
+  },
+  {
+    "id": "roadmap-h",
+    "pair": "roadmap",
+    "label": "Human",
+    "text": "The classic expression of product strategy is a roadmap, which acts as a bridge between your strategic vision and your backlog of daily tasks. The roadmap communicates the problems the team will be focused on solving to achieve the larger vision and goals and what they hope to accomplish. An agile roadmap conveys the sequence of work the team plans to take on, but not the exact timing.",
+    "citation": {
+      "title": "18F Product Guide · Craft a roadmap",
+      "url": "https://github.com/18F/guides/blob/debc24b34f23686194d9fe42e391859d569bd39a/content/product/define/roadmap.md"
+    }
+  },
+  {
+    "id": "roadmap-a",
+    "pair": "roadmap",
+    "label": "AI",
+    "text": "A roadmap gives the team a shared account of what it intends to learn and deliver. The first part should name the problems people are facing now. Later parts can be less precise because the team may learn enough to change them. It helps to put decisions and dependencies on the same page as planned releases. Someone outside the team should be able to tell what the next piece of work is for and what could move it.",
+    "citation": null
+  },
+  {
+    "id": "privacy-h",
+    "pair": "privacy",
+    "label": "Human",
+    "text": "What is considered PII depends on context. Recordings of people’s voices and photos and videos of people are always considered PII. This includes recorded interviews and usability tests. Email addresses, phone numbers, and mailing addresses are sometimes considered PII; and when collected, stored, or presented in combination with a first name they often become PII.",
+    "citation": {
+      "title": "18F UX Guide · Privacy",
+      "url": "https://github.com/18F/guides/blob/debc24b34f23686194d9fe42e391859d569bd39a/content/ux-guide/research/privacy.md"
+    }
+  },
+  {
+    "id": "privacy-a",
+    "pair": "privacy",
+    "label": "AI",
+    "text": "The sensitivity of a detail can change when it sits beside another detail. A job title may reveal little on its own. In a small team, the same title beside a date can make one person easy to pick out. Before sharing notes, read them as someone who already knows the people involved. Remove details that would let that person recognize a participant when they add nothing to the analysis.",
+    "citation": null
+  },
+  {
+    "id": "user-needs-h",
+    "pair": "user-needs",
+    "label": "Human",
+    "text": "Real user needs should inform product decisions. Whether your audience includes members of the public or government employees, decision-makers must include real people from the beginning of the design process. Test your team's assumptions and the products and services you build with real people to keep focused on what is most useful and important.",
+    "citation": {
+      "title": "U.S. Web Design System · Design principles",
+      "url": "https://github.com/uswds/uswds-site/blob/af13d80f071c3d897bee422f51954d9d7d156474/pages/design-principles/overview.md#start-with-real-user-needs"
+    }
+  },
+  {
+    "id": "user-needs-a",
+    "pair": "user-needs",
+    "label": "AI",
+    "text": "Bring people who use a service into the work while the team can still change course. Ask them to complete an ordinary task with a rough version and watch where they pause. A short conversation afterwards can explain what the team missed. Run the same task again once you have made a change. Decision makers should be able to see which observation led to which change.",
+    "citation": null
+  },
+  {
+    "id": "disagreement-h",
+    "pair": "disagreement",
+    "label": "Human",
+    "text": "First: the opinion which it is attempted to suppress by authority may possibly be true. Those who desire to suppress it, of course deny its truth; but they are not infallible. They have no authority to decide the question for all mankind, and exclude every other person from the means of judging. To refuse a hearing to an opinion, because they are sure that it is false, is to assume that their certainty is the same thing as absolute certainty.",
+    "citation": {
+      "title": "John Stuart Mill · On Liberty, chapter II",
+      "url": "https://github.com/standardebooks/john-stuart-mill_on-liberty/blob/5de96a518ab9addd11626818b8a05b742626582c/src/epub/text/chapter-2.xhtml"
+    }
+  },
+  {
+    "id": "disagreement-a",
+    "pair": "disagreement",
+    "label": "AI",
+    "text": "The right to hear an argument matters most when its conclusion is unpopular. We may grant that the people who reject a claim have considered it carefully. Their confidence still leaves open the possibility of error. When they deny others a chance to examine it, they remove one of the ordinary ways to find out if they are wrong. The public loses the use of its own judgment at the moment when that judgment is most needed.",
+    "citation": null
+  },
+  {
+    "id": "solitude-h",
+    "pair": "solitude",
+    "label": "Human",
+    "text": "This is a delicious evening, when the whole body is one sense, and imbibes delight through every pore. I go and come with a strange liberty in Nature, a part of herself. As I walk along the stony shore of the pond in my shirtsleeves, though it is cool as well as cloudy and windy, and I see nothing special to attract me, all the elements are unusually congenial to me. The bullfrogs trump to usher in the night, and the note of the whip-poor-will is borne on the rippling wind from over the water.",
+    "citation": {
+      "title": "Henry David Thoreau · Walden, “Solitude”",
+      "url": "https://github.com/standardebooks/henry-david-thoreau_walden/blob/73623f64b08fbb42c5c5fee2a057f3e5e8b69dfa/src/epub/text/solitude.xhtml"
+    }
+  },
+  {
+    "id": "solitude-a",
+    "pair": "solitude",
+    "label": "AI",
+    "text": "This evening I took the narrow path beside the pond while the light still showed the white sides of the stones. A breeze crossed the water and found its way into the reeds on my side. I sat where the bank was dry and heard a bird call twice from somewhere beyond the bend. The answer came a little later. After a while there was enough light to see the far shore and too little to see the path.",
+    "citation": null
+  }
+]

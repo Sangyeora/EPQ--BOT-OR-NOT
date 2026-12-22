@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AUTHOR UNKNOWN. Study administration</title>
+  <link rel="stylesheet" href="/admin/panel.css">
+  <script defer src="/admin/panel.js"></script>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="mast"><b>AUTHOR UNKNOWN.</b><span>Study administration</span><a href="/?study=1" target="_blank" rel="noopener">Participant view ↗</a></div>
+    <nav aria-label="Workspace">
+      <button data-view="results" aria-pressed="true">Responses</button>
+      <button data-view="library">Corpus</button>
+      <button data-view="release">Deployment</button>
+      <button data-view="feedback">Bug reports</button>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <p id="status" role="status" hidden></p>
+  <section id="results">
+    <div class="bar">
+      <h1>Responses</h1>
+      <label>Dataset
+        <select id="dataset">
+          <option value="research">Formal study</option><option value="pilot">Pilot</option>
+          <option value="demo">Study demo</option><option value="immersive">Immersive gameplay</option>
+        </select>
+      </label>
+      <label>Release<select id="version"><option value="">All releases</option></select></label>
+      <label id="block-filter" hidden>Gameplay block
+        <select id="block"><option value="core">First 10</option><option value="optional">Optional</option></select>
+      </label>
+      <button id="refresh">Refresh</button>
+    </div>
+    <div class="metrics" id="counts"></div>
+    <p class="hint" id="scope"></p>
+    <div class="bar">
+      <h2>Anonymous sessions</h2>
+      <a id="export-csv">Raw CSV ↓</a><a id="export-json">Raw JSON ↓</a>
+    </div>
+    <p id="empty">No sessions recorded.</p>
+    <div class="split" id="inspect" hidden>
+      <div id="sessions" class="scroll" aria-label="Anonymous participants"></div>
+      <div id="session"></div>
+    </div>
+    <div class="bar">
+      <h2>Word selection rates</h2>
+      <label>Filter<input type="search" id="word" placeholder="Find a word"></label>
+      <a id="export-rates">Token CSV ↓</a>
+    </div>
+    <p class="hint">Each word occurrence counts once, grouped by case-insensitive spelling and actual source. Only explicitly marked words count as selections.</p>
+    <div class="scroll">
+      <table><thead><tr><th>Word</th><th>Source</th><th>Exposures</th><th>Selected</th><th>Rate</th></tr></thead><tbody id="rates"></tbody></table>
+    </div>
+    <button id="more" hidden>More words</button>
+  </section>
+  <section id="library" hidden>
+    <div class="bar">
+      <h1>Corpus</h1><a href="/admin/corpus?format=csv">Draft CSV ↓</a><a href="/admin/corpus">Draft JSON ↓</a>
+    </div>
+    <p class="hint">Edits create new draft revisions. Published releases and existing participants retain their texts.</p>
+    <div class="split">
+      <div>
+        <button id="new">+ Add passage</button>
+        <div id="documents" class="scroll"></div>
+      </div>
+      <form id="editor">
+        <div class="bar"><h2 id="heading">New passage</h2><label id="history-label" hidden>Load revision<select id="history"></select></label></div>
+        <div class="fields">
+          <label>Document ID<input required name="id" placeholder="Unique ID"></label>
+          <label>Matched pair<input required name="pair" placeholder="Shared topic ID"></label>
+          <label>Authorship<select name="label"><option>Human</option><option>AI</option></select></label>
+        </div>
+        <label>Original English passage<textarea name="text" rows="8" required></textarea></label>
+        <label>Provenance<input name="provenance" placeholder="Source, date and edition or model origin"></label>
+        <div class="fields">
+          <label>Public source title<input name="title"></label>
+          <label>Public source URL<input type="url" name="url" placeholder="https://"></label>
+        </div>
+        <label>Permissions<input name="permissions" placeholder="Licence or written permission"></label>
+        <label>Generation settings<textarea name="generation" rows="2" placeholder="Model, date, prompts, temperature and settings"></textarea></label>
+        <button class="primary">Save revision</button>
+      </form>
+    </div>
+    <h2>Import new passages</h2>
+    <p class="hint">Upload CSV or JSON, up to 4 MB per request. Required columns are <code>id, pair, label, text</code>. Label must be Human or AI. Duplicate IDs cancel the whole import.</p>
+    <form class="bar" id="import">
+      <input type="file" aria-label="Corpus file" accept=".json,.csv" required>
+      <button>Import drafts</button>
+    </form>
+  </section>
+  <section id="release" hidden>
+    <h1>Deployment</h1>
+    <p id="current"></p>
+    <p class="hint" id="approval"></p>
+    <form id="publish">
+      <div class="fields">
+        <label>New participants enter<select id="condition"><option value="pilot">Pilot</option><option value="research">Formal study</option><option value="demo">Study demo only</option></select></label>
+        <label>Documents per participant<input id="length" type="number" min="2" value="10" step="2" required></label>
+      </div>
+      <div id="settings">
+        <label>Participant information and consent wording<textarea id="information" rows="7" placeholder="Include the approved purpose, procedure, data use, retention, withdrawal limits and contact instructions." required></textarea></label>
+        <h2>Release contents</h2>
+        <p class="hint">Select complete pairs, one human and one AI passage per pair. The server samples pairs without replacement and shuffles all passages for each participant.</p>
+        <label class="inline"><input type="checkbox" id="all"> Select all latest drafts</label>
+        <div class="scroll" id="revisions"></div>
+      </div>
+      <p><label class="inline"><input id="confirm" type="checkbox" required> I have reviewed this configuration and authorise it for new participants.</label></p>
+      <button class="primary">Apply configuration</button>
+    </form>
+    <h2>Release history</h2><div id="releases"></div>
+  </section>
+  <section id="feedback" hidden><h1>Bug reports</h1><div id="reports"></div></section>
+</main>
+</body>
+</html>
